@@ -128,7 +128,7 @@
             '<a href="https://university.avolv.ai" target="_blank" rel="noopener noreferrer"><span class="av-ic">\uD83C\uDF93</span> University</a>' +
           '</div></div>' +
         '</div>' +
-        '<div class="av-right"><a class="av-login" href="https://app.avolv.ai/login">Log In</a><a class="av-cta" href="/get-started.html">Get Started</a></div>' +
+        '<div class="av-right"><a class="av-login" href="https://app.avolv.ai/login">Log In</a><a class="av-cta" href="/get-started.html">Start free trial</a></div>' +
         '<button class="av-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>' +
       '</div></nav>' +
       '<div class="av-mobile"><div class="av-mobile-in">' +
@@ -167,7 +167,7 @@
         '<a class="av-sub ' + act("/articles").trim() + '" href="/articles">Articles</a>' +
         '<a class="av-sub" href="https://university.avolv.ai" target="_blank" rel="noopener noreferrer">University</a>' +
         '<a href="https://app.avolv.ai/login">Log In</a>' +
-        '<a class="av-m-cta" href="/get-started.html">Get Started</a>' +
+        '<a class="av-m-cta" href="/get-started.html">Start free trial</a>' +
       '</div></div>' +
     '</div>';
 

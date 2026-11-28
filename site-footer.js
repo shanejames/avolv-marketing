@@ -61,7 +61,7 @@
           '<a href="/case-studies/resort-pool-services.html">Case Studies</a>' +
           '<a href="/articles">Articles</a>' +
           '<a href="/vs/skimmer.html">Compare</a>' +
-          '<a href="/get-started.html">Get Started</a>' +
+          '<a href="/get-started.html">Start free trial</a>' +
           '<a href="https://university.avolv.ai" target="_blank" rel="noopener noreferrer">Avolv University</a>' +
         '</div>' +
       '</div>' +

@@ -90,7 +90,7 @@
           '<a class="' + act("/articles").trim() + '" href="/articles">Articles</a>' +
           '<a class="av-blue" href="https://university.avolv.ai" target="_blank" rel="noopener noreferrer">University</a>' +
         '</div>' +
-        '<div class="av-right"><a class="av-login" href="https://app.avolv.ai/login">Log In</a><a class="av-cta" href="/get-started.html">Get Started</a></div>' +
+        '<div class="av-right"><a class="av-login" href="https://app.avolv.ai/login">Log In</a><a class="av-cta" href="/get-started.html">Start free trial</a></div>' +
       '</div></nav>' +
     '</div>';
 
